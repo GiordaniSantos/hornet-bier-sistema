@@ -43,10 +43,10 @@ if($ordemServico->data_saida && date('d/m/Y', strtotime(str_replace('/', '-', $o
     <body>
         <table>
             <tr>
-                <td style="text-align: center; width: 200px;"><img src="https://hornetbier.com.br/images/nova-logo.png" alt="Hornet Bier Logo"></td>
+                <td style="text-align: center; width: 200px;"><img src="https://hornetbier.com.br/images/logo-nova.jpeg" style="border-radius: 75px;" alt="Hornet Bier Logo"></td>
                 <td style="text-align: center;">
                     <h3>RELATÓRIO ATENDIMENTO TÉCNICO</h3>
-                    Hornetbier Manutenção de Chopeiras, Vendas e Projetos<br>
+                    Chopeira Hornetbier Manutenção, Vendas e Projetos<br>
                     CNPJ 50.934.088 / 0001-97<br>
                     Sapucaia do Sul, Bairro Vargas. CEP. 93219-070<br>
                     Fone: (51) 99944-6655<br>
